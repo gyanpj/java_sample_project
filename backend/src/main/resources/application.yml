@@ -1,0 +1,29 @@
+
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/kkdb
+    username: kk_user
+    password: kk_pass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
+
+# --- Mock external integrations (DEMO VALUES ONLY) ---
+integrations:
+  tenable:
+    api_key: "TEN-ABLE-API-KEY-1234567890"
+  snyk:
+    token: "snyk_test_token_abcdef123456"
+  semgrep:
+    token: "sgpt_token_demo_123"
+  aws:
+    access_key_id: "AKIADEMOACCESSKEY"
+    secret_access_key: "DEMO/secretKey+NotReal123"
+    region: "us-west-2"
